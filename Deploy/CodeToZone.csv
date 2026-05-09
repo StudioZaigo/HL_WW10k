@@ -1,0 +1,402 @@
+﻿/AA,2,522A,39,Abu Ail Is.
+/BR,23,949A,41,Blenheim Reef
+/GR,93,950A,53,Geyser Reef
+1A,246,501A,28,Sov.Mil.Order of Malta
+1M,178,900A,62,Minerva Reef
+1S,247,502A,50,Spratly Is.
+3A,260,503A,27,Monaco
+3B6,4,504A,53,Agalega & St.Brandon
+3B8,165,505A,53,Mauritius
+3B9,207,506A,53,Rodriguez I.
+3C,49,507A,47,Equatorial Guinea
+3C0,195,508A,52,Annobon I.
+3D2,176,509A,56,Fiji
+3D2/C,489,510A,56,Conway Reef
+3D2/R,460,511A,56,Rotuma I.
+3DA,468,512A,57,Eswatini
+3V,474,513A,37,Tunisia
+3W,293,514A,49,Vietnam
+3X,107,515A,46,Guinea
+3Y/B,24,516A,67,Bouvet
+3Y/P,199,517A,72,Peter 1 I.s
+4J,18,739A,29,Azerbaijan
+4L,75,730A,29,Georgia
+4O,514,802A,28,Montenegro
+4S,315,519A,41,Sri Lanka
+4U_ITU,117,520A,28,ITU HQ
+4U_UN,289,521A,8,United Nations HQ
+4W,511,849A,54,Timor-Leste
+4W/Y,154,849A,39,Yemen Arab Rep.
+4X,336,523A,39,Israel
+5A,436,524A,38,Libya
+5B,215,525A,39,Cyprus
+5H,470,526A,53,Tanzania
+5N,450,527A,46,Nigeria
+5R,438,528A,53,Madagascar
+5T,444,529A,46,Mauritania
+5U,187,530A,46,Niger
+5V,483,531A,46,Togo
+5W,190,532A,62,Western Samoa
+5X,286,533A,48,Uganda
+5Z,430,534A,48,Kenya
+6W,456,535A,46,Senegal
+6Y,82,536A,11,Jamaica
+7J1,194,902A,45,Okino Tori-shima
+7O,492,537A,39,Yemen
+7P,432,538A,57,Lesotho
+7Q,440,539A,53,Malawi
+7X,400,540A,37,Algeria
+8P,62,541A,11,Barbados
+8Q,159,542A,41,Maldives
+8R,129,543A,12,Guyana
+8Z4,226,903A,39,Saudi Arabia/Iraq Neut. Zone
+8Z5,68,904A,39,Kuwait/Saudi Arabia Neut. Zone
+9A,497,830A,28,Croatia
+9G,424,544A,46,Ghana
+9H,257,545A,28,Malta
+9J,482,546A,53,Zambia
+9K,348,547A,39,Kuwait
+9L,458,548A,46,Sierra Leone
+9M2,299,549A,54,W.Malaysia
+9M6,46,550A,54,E.Malaysia
+9N,369,551A,42,Nepal
+9Q,414,552A,52,"Congo, Republic of"
+9S4,210,905A,28,Sarr
+9U,404,553A,52,Burundi
+9U5,208,906A,52,Ruanda-Urundi
+9V,381,554A,54,Singapore
+9X,454,555A,52,Rwanda
+9Y,90,556A,11,Trinidad & Tobago
+A2,402,557A,57,Botswana
+A3,160,558A,62,Tonga
+A4,370,559A,39,Oman
+A5,306,560A,41,Bhutan
+A6,391,561A,39,United Arab Emirates
+A7,376,562A,39,Qatar
+A9,304,563A,39,Bahrain
+AC3,231,907A,41,Sikkim
+AC4,268,908A,41,Tibet
+AP,372,564A,41,Pakistan
+B,318,565A,,China
+BS7,506,843A,50,Scarboorough Reef
+BV,386,566A,44,Taiwan
+BV9P,505,842A,44,Pratas I.
+C2,157,567A,65,Nauru
+C3,203,568A,27,Andorra
+C5,422,569A,46,The Gambia
+C6,60,570A,11,Bahamas
+C9,181,571A,53,Mozambique
+C9/M,164,571A,33,Manchuria
+CE,112,572A,,Chile
+CE0A,47,573A,63,Easter I.
+CE0X,217,574A,14,San Felix & San Ambrosio
+CE0Z,125,575A,14,Juan Fernandez Is.
+CE9/KC4,13,826A,,Antarctica
+CM,70,577A,11,Cuba
+CN,446,576A,37,Morocco
+CN2,264,910A,37,Tangier
+CP,104,578A,,Bolivia
+CR8/D,42,911A,41,"Damao, Diu"
+CR8/G,101,912A,41,Goa
+CR8/P,200,913A,54,Porutuguese Timor
+CT,272,579A,37,Portugal
+CT3,256,580A,36,Madeira Is.
+CU,149,581A,36,Azores
+CX,144,582A,14,Uruguay
+CY0,211,583A,9,Sable I.
+CY9,252,584A,9,St.Paul I.
+D2,401,585A,52,Angola
+D4,409,586A,46,Cape Verde
+D6,411,587A,53,Comoros
+DA,230,588A,28,Fed.Rep. of Germany
+DA/G*,81,588A,28,Germany
+DU,375,589A,50,Philippines
+E3,51,841A,48,Eritrea
+E4,510,847A,39,Palestine
+E5/N,191,813A,62,North Cook Is.
+E5/S,234,814A,62,South Cook Is.
+E6,188,815A,62,Niue
+E7,501,837A,28,Bosnia-Herzegovina
+EA,281,590A,37,Spain
+EA6,21,591A,37,Balearic Is.
+EA8,29,592A,36,Canary Is.
+EA9,32,593A,37,Ceuta and Meliila
+EA9/I,113,593A,37,Ifni
+EI,245,594A,27,Ireland
+EK,14,731A,29,Armenia
+EL,434,595A,46,Liberia
+EP,330,596A,40,Iran
+ER,179,747A,29,Moldova
+ES,52,740A,29,Estonia
+ET,53,597A,48,Ethiopia
+EU,27,738A,29,Belarus
+EX,135,746A,,Kyrgyzstan
+EY,262,744A,30,Tajikistan
+EZ,280,742A,30,Turkmenistan
+F,227,598A,27,France
+FF,59,917A,46,French West Africa
+FG,49,599A,11,Guadeloupe
+FH,169,600A,53,Mayotte
+FH/C,39,600A,53,Comoros
+FI8,58,917A,49,French Indo-Chaina
+FJ,516,853A,11,Saint Barthelemy
+FK,162,601A,56,New Caledonia
+FK/C,512,848A,56,Chesterfield Is.
+FM,84,602A,11,Martinique
+FN8,67,919A,41,French India
+FO,175,603A,63,French Polynesia
+FO/A,508,845A,63,Austral Is.
+FO/C,36,604A,10,Clipperton
+FO/M,509,846A,63,Marquesas Is.
+FP,277,605A,9,St. Pierre & Miquelon
+FQ8,57,920A,52,Fr. Equatorial Africa
+FR,453,606A,53,Reunion
+FR/G,99,607A,53,Glorioso Is.
+FR/J,124,608A,53,"Juan de Nova,Europa"
+FR/T,276,609A,53,Tromelin I.
+FS,213,610A,11,Saint Martin
+FT/W,41,611A,68,Crozet I.
+FT/X,131,612A,68,Kerguelen Is.
+FT/Z,10,613A,68,Amsterdam & St.paul Is.
+FW,298,614A,62,Wallis & Futuna Is.
+FY,63,615A,12,French Guiana
+G,223,616A,27,England
+GD,114,617A,27,Isle of Man
+GI,265,618A,27,Northern Ireland
+GJ,122,619A,27,Jerscy
+GM,279,620A,27,Scotland
+GU,106,621A,27,Guernscy
+GW,294,622A,27,Wales
+H4,185,623A,51,Solomon Is.
+H40,507,844A,51,Temtu Province
+HA,239,624A,28,Hungary
+HB,287,625A,28,Switzerland
+HB0,251,626A,28,Liechtenstein
+HC,120,627A,12,Ecuador
+HC8,71,628A,12,Galapagos Is.
+HH,78,629A,11,Haiti
+HI,72,630A,11,Dominican Republic
+HK,116,631A,12,Colombia
+HK0/B,19,921A,11,Baja Nuevo
+HK0/M,161,632A,12,Malpelo I.
+HK0/S,216,633A,12,San Andres & Provldencia
+HK0/SB,228,922A,11,Serrana Bank & Roncador Cay
+HL,137,634A,44,Republic of Korea
+HP,88,635A,11,Panama
+HR,80,636A,11,Honduras
+HS,387,637A,49,Thailand
+HV,295,638A,28,Vatican
+HZ,378,639A,39,Saudi Arabia
+I,248,640A,28,Italy
+I1,271,923A,11,Trieste
+I5,115,924A,48,Italian Somaliland
+IS0,225,641A,28,Sardinia
+J2,382,642A,48,Djibouti
+J3,77,643A,11,Grenada
+J5,109,644A,46,Guinea Bissau
+J6,97,645A,11,St. Lucia
+J7,95,646A,11,Dominica
+J8,98,647A,11,St. Vincent
+JA,339,500A,45,Japan
+JD1/M,177,648A,90,Minami Torishima
+JD1/O,192,649A,45,Ogasawara
+JT,363,650A,,Mongolia
+JW,259,651A,18,Svalbard
+JX,118,652A,18,Jan Mayen
+JY,342,653A,39,Jordan
+JZ0,184,,51,Netherlands N. Guinea
+K,291,784A,,U.S.A
+KG4,105,655A,11,Guantanamo Bay
+KH0,166,656A,64,Mariana Is.
+KH1,20,657A,61,Baker. Howland Is.
+KH2,103,658A,64,Guam
+KH3,123,659A,61,Johnston I.
+KH4,174,660A,61,Midway I.
+KH5,197,661A,,Palmyra.Jarvis Is.
+KH5K,134,662A,61,Kingman Reef
+KH6,110,663A,61,Hawaiian Is.
+KH7K,138,664A,61,Kure I.
+KH8,9,665A,62,American Samoa
+KH8/S,515,665A,62,Swains I.
+KH9,297,666A,65,Wake I.
+KL,6,667A,,Alaska
+KP1,182,668A,11,Navassa I.
+KP2,285,669A,11,Virgin Is.
+KP4,202,670A,11,Puerto Rico
+KP5,43,671A,11,Desecheo I.
+KR6,193,926A,45,Okinawa(Ryukyu Is.)
+KS4,261,927A,11,Swan Is.
+KZ5,28,928A,11,Canal Zone
+LA,266,672A,18,Norway
+LU,100,673A,,Argentina
+LX,254,674A,27,Luxembourg
+LY,146,748A,29,Lithuania
+LZ,212,675A,28,Bulgaria
+OA,136,676A,12,Peru
+OD,354,677A,39,Lebanon
+OE,206,678A,28,Austria
+OH,224,679A,18,Finland
+OH0,5,680A,18,Aland Is.
+OJ0,167,681A,18,Market Reef
+OK,503,682A,28,Czecho Rep.
+OK/C,218,682A,28,Czechoslovakia
+OM,504,840A,28,Slovakia Rep.
+ON,209,683A,27,Belgium
+OX,237,684A,,Greenland
+OY,222,685A,18,Faroe Is.
+OZ,221,686A,18,Denmark
+P2,163,687A,51,Papua New Guinea
+P2/P,198,929A,51,Papua Territory
+P2/T,267,930A,51,Terr. New Guinea
+P4,91,688A,11,Aruba
+P5,344,689A,44,DPR of Korea
+PA,263,690A,27,Netherlands
+PJ2,517,854A,11,Curacao
+"PJ2,9*",85,691A,11,Bonalte. Curacao(N A)
+PJ4,520,855A,11,Bonaire
+PJ5,519,856A,11,Saba & St. Eustatius
+PJ7,518,857A,11,St. Maarten
+"PJ7,8*",255,692A,11,St.Maarten Saba St.Eustati
+PK1,119,931A,54,Java
+PK4,258,932A,54,Sumatra
+PK5,183,933A,54,Netherlands Borneo
+PK6,30,934A,54,Celebe & Molucca Is.
+PY,108,693A,,Brazil
+PY0F,56,694A,13,Fernando de Noronha
+PY0S,253,695A,13,St.Peter & St.Paul Rocks.
+PY0T,273,696A,15,Trindade & Martin Vaz. Is.
+PZ,140,697A,12,Surinam
+R1F,61,734A,75,Franz Josef Land
+R1M,151,518A,29,Malyj Vysotskij I.
+S0,302,698A,46,Western Sahara
+S2,305,699A,41,Bangladesh
+S5,499,832A,28,Slovenia
+S7,379,700A,53,Seychelles
+S9,219,701A,47,Sao Tome & Principe
+SM,284,702A,18,Sweden
+SP,269,703A,28,Poland
+ST,466,704A,,Sudan
+ST0,244,705A,48,Southen Sudan
+SU,478,706A,38,Egypt
+SV,236,707A,28,Greece
+SV/A,180,708A,28,Mount Athos
+SV5,45,709A,28,Dodecanese
+SV9,40,736A,28,Crete
+T2,282,711A,65,Tuvalu
+T30,301,712A,65,Kiribati(Gilbert Is.)
+T31,31,713A,62,C.Kiribati(Brit.Phoenix
+T32,48,714A,,E.Kiribati(Line Is.)
+T33,490,715A,65,Banaba I.(Ocean I.)
+T5,232,716A,48,Somalia
+T7,278,717A,28,San Marino
+T8,22,654A,64,Palau
+TA,390,718A,39,Turkey
+TF,242,719A,17,Iceland
+TG,76,710A,11,Guatemala
+TI,308,721A,11,Costa Rica
+TI9,37,722A,11,Cocos I.
+TJ,406,723A,47,Cameroon
+TK,214,724A,28,Corsica
+TL,408,725A,47,Central African
+TN,412,726A,52,Congo
+TR,420,727A,52,Gabon
+TT,410,728A,47,Chad
+TU,428,729A,46,Cote d'Ivoire
+TY,416,720A,46,Benin
+TZ,442,751A,46,Mali
+UA1,54,733A,,Eu.Russian
+UA2,126,735A,29,Kaliningrad
+UA9,15,732A,,As.Russian
+UJ,292,743A,30,Uzbekistan
+UN,130,745A,293031,Kazakhstan
+UN1,128,834A,19,Karelo-Finnish Rep.
+UR,288,737A,29,Ukraine
+V2,94,741A,11,Antigua & Barbuda
+V3,66,752A,11,Belize
+V4,249,753A,11,St. Christopher & Nevis
+V5,464,754A,57,Namibia
+V6,173,755A,65,Micronesia (ECI)
+V7,168,756A,65,Marshall Is.
+V8,345,757A,54,Brunei
+VE,1,758A,,Canada
+VK,150,759A,,Australia
+VK0/H,111,766A,68,Heard Is.
+VK0/M,153,767A,60,Macquarie Is.
+VK9C,38,763A,54,Cocos-Keeling Is.
+VK9L,147,760A,60,Lord Howe Is.
+VK9M,171,764A,56,Mellish Reef
+VK9N,189,765A,60,Norfork Is.
+VK9W,303,761A,55,Willis Is.
+VK9X,35,762A,54,Christmas Is.
+VO,186,935A,9,"Newfoundland, Labrador"
+VP2E,12,768A,11,Anguilla
+VP2M,96,769A,11,Montserrat
+VP2V,65,770A,11,Brit.Virgin Is.
+VP5,89,771A,11,Turks & Caicos Is.
+VP6,172,779A,63,Pitcairn Is.
+VP6/D,513,850A,63,Ducie I.
+VP8,141,772A,16,Falkland Is.
+VP8/G,235,773A,73,South Georgia Is.
+VP8/O,238,774A,73,South Orkney Is.
+VP8/SA,240,775A,73,South Sandwich Is.
+VP8/SH,241,776A,73,South Shetland Is.
+VP9,64,777A,11,Bermuda
+VQ1,307,936A,53,Zanzibar
+VQ6,26,937A,48,British Somaliland
+VQ9,33,778A,41,Chagos Is.
+VQ9/A,8,938A,53,Aldabra
+VQ9/D,44,939A,53,Desroches
+VQ9/F,55,940A,53,Farquhar
+VR,321,780A,44,Hong Kong
+VS2,155,941A,54,Malaya
+VS4,220,942A,54,Sarawak
+VS9A,243,943A,39,People's Dem. Rep. of Yemen
+VS9H,139,944A,39,Kuria Muria I.
+VS9K,127,945A,39,Kamaran Is.
+VU,324,781A,41,India
+VU4,11,782A,49,Andaman & Nicodar Is.
+VU7,142,783A,41,Laccadive Is.
+XE,50,785A,10,Mexico
+XF4,204,786A,10,Revilla Gigedo
+XT,480,787A,46,Burkina Faso
+XU,312,788A,49,Kampuchea
+XW,143,789A,49,Laos
+XX9,152,790A,44,Macao
+XY,309,791A,49,Myanmar
+Y2*,229,915A,28,German Dem. Rep.
+YA,3,793A,40,Afghanistan
+YB,327,794A,5154,Indonesia
+YI,333,795A,,Iraq
+YJ,158,796A,56,Vanuatu
+YK,384,797A,39,Syria
+YL,145,749A,29,Latvia
+YN,86,798A,11,Nicaragua
+YO,275,799A,28,Romania
+YS,74,801A,11,El Salvador
+YU,296,802A,28,Serbia
+YV,148,803A,12,Venezuela
+YV0,17,804A,11,Aves Is.
+Z2,452,805A,53,Zimbabwe
+Z3,502,838A,28,Macedonia
+Z6,0,859A,28,Kosovo
+Z8,532,705A,4748,South Sudan
+ZA,7,806A,28,Albania
+ZB2,233,807A,37,Gibraltar
+ZC4,283,808A,39,UK Bases on Cypr
+ZC5,25,946A,54,British North Borneo
+ZC6,196,947A,39,Palestine
+ZD4,102,948A,46,"Gold Coast, Togoland"
+ZD7,250,809A,66,St. Helena
+ZD8,205,810A,66,Ascension Is.
+ZD9,274,811A,66,Tristan da Cunha & Gough I
+ZF,69,812A,11,Cayman Is.
+ZK3,270,816A,62,Tokelau Is.
+ZL,170,817A,60,New Zealand
+ZL7,34,818A,60,Chatham Is.
+ZL8,133,819A,60,Kermadec Is.
+ZL9,16,820A,60,Auckland Is. & Campbell Is
+ZP,132,821A,14,Paraguay
+ZS,462,822A,57,Rep. of South Africa
+ZS0,493,823A,57,Penguin Is.
+ZS8,201,824A,57,Price Edward & Marion Is.
+ZS9,488,825A,57,Walvis Bay
